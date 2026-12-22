@@ -9,7 +9,7 @@ def main():
     ap=argparse.ArgumentParser();ap.add_argument("--config",default="config/project.example.json");a=ap.parse_args()
     cfg=json.loads(Path(a.config).read_text());root=Path(cfg["output_dir"]);target=tuple(cfg.get("target_shape",[128,128,128]))
     rows=[]
-    for p in sorted(root.glob("sub-*/ses-*/*_128x128x128.nii.gz")):
+    for p in sorted(root.glob("sub-*/ses-*/*_128.nii.gz")):
         try:
             img=nib.load(str(p));arr=img.get_fdata(dtype=np.float32)
             finite=bool(np.isfinite(arr).all());lo=float(np.nanmin(arr));hi=float(np.nanmax(arr))
