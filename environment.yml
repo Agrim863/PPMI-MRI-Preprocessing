@@ -1,0 +1,15 @@
+name: clinica
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - scipy
+  - nibabel
+  - pydicom
+  - pandas
+  - pip:
+      - clinica==0.12.0
+      - dcm2bids==3.3.1
