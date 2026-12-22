@@ -44,7 +44,7 @@ def main():
     if not inputs: raise SystemExit("No *_brain.nii.gz files found; run step 5 first.")
     for src in inputs:
         sub=next(p for p in src.parts if p.startswith("sub-"));ses=next(p for p in src.parts if p.startswith("ses-"))
-        dst=outroot/sub/ses/f"{sub}_{ses}_{target[0]}x{target[1]}x{target[2]}.nii.gz"
+        dst=outroot/sub/ses/f"{sub}_{ses}_128.nii.gz"
         if dst.exists() and not a.force: print(f"SKIP {sub}/{ses}");continue
         shape,lo,hi=resize_and_normalize(src,dst,target)
         print(f"OK {sub}/{ses}: shape={shape}, range=[{lo:.4f},{hi:.4f}] -> {dst}")
