@@ -1,0 +1,18 @@
+{
+  "base_dir": "/home/pc/PPMI",
+  "dicom_root": "/home/pc/PPMI/data/PD",
+  "metadata_csv": "/home/pc/PPMI/data/PD/idaSearch_10_23_2026.csv",
+  "reports_dir": "/home/pc/PPMI/reports",
+  "manifest_csv": "/home/pc/PPMI/config/manifest_selected.csv",
+  "bids_dir": "/home/pc/ppmi_bids",
+  "caps_dir": "/home/pc/ppmi_caps",
+  "work_dir": "/home/pc/PPMI/clinica_work",
+  "output_dir": "/home/pc/ppmi_128",
+  "session": "M00",
+  "registration_batch_size": 10,
+  "registration_n_procs": 1,
+  "bet_fraction": 0.4,
+  "target_shape": [128, 128, 128],
+  "excluded_subjects": ["3869"],
+  "held_out_ambiguous_subjects": ["3510", "40338", "40533", "40534", "40541"]
+}
